@@ -1,1 +1,6 @@
+<<<<<<< HEAD
 git branching
+=======
+Git branching
+hi
+>>>>>>> 217a0c54e1eb1489417a474f491a496ce2c699b5
